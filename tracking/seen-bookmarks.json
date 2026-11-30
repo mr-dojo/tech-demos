@@ -140,6 +140,14 @@
       "source": "GitHub trending daily (731 stars today, 74.3k total; trending Nov 19, Nov 26 and Nov 27)",
       "date": "2026-11-27",
       "slug": "diagram-voltline-blueprints"
+    },
+    {
+      "id": "cli-anything",
+      "title": "CLI-Anything (HKUDS: turns any software into an agent-native CLI + SKILL harness with JSON output, CLI-Hub registry; Apache-2.0)",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "source": "GitHub trending daily (724 stars today, 68.6k total; runner-up Nov 19, Nov 25, Nov 26 and trending again Nov 30)",
+      "date": "2026-11-30",
+      "slug": "cli-anything-voltline-ops"
     }
   ],
   "built": [
