@@ -148,6 +148,14 @@
       "source": "GitHub trending daily (724 stars today, 68.6k total; runner-up Nov 19, Nov 25, Nov 26 and trending again Nov 30)",
       "date": "2026-11-30",
       "slug": "cli-anything-voltline-ops"
+    },
+    {
+      "id": "cloudflare-clairic-flash",
+      "title": "Cloudflare Clairic + Clairic-flash (open-weight 27B/9B extraction models: typed fields with confidence scores and character spans from text, images and PDFs, sub-second; Workers AI @cf/cloudflare/clairic-flash + Hugging Face weights)",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "source": "Hacker News front page (227 points, 46 comments, https://news.ycombinator.com/item?id=50710269)",
+      "date": "2026-12-01",
+      "slug": "clairic-voltline-spec-intake"
     }
   ],
   "built": [
