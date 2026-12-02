@@ -156,6 +156,14 @@
       "source": "Hacker News front page (227 points, 46 comments, https://news.ycombinator.com/item?id=50710269)",
       "date": "2026-12-01",
       "slug": "clairic-voltline-spec-intake"
+    },
+    {
+      "id": "amazon-ergo",
+      "title": "Amazon Ergo-1.0 (open-weight 1.1T MoE / 55B active, agentic coding + professional work, 1M context; HF Amazon-FMR/Ergo; Bedrock OpenAI-compatible API, $1/$3 per 1M tokens, 400+ tok/s)",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News front page (1,623 points, 637 comments, https://news.ycombinator.com/item?id=50718402) + futuretools.io news",
+      "date": "2026-12-02",
+      "slug": "ergo-voltline-build-agent"
     }
   ],
   "built": [
