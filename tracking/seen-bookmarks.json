@@ -164,6 +164,14 @@
       "source": "Hacker News front page (1,623 points, 637 comments, https://news.ycombinator.com/item?id=50718402) + futuretools.io news",
       "date": "2026-12-02",
       "slug": "ergo-voltline-build-agent"
+    },
+    {
+      "id": "gemini-4-live",
+      "title": "Gemini 4 Live (Google real-time audio model on the Live API, gemini-4-live; 3x faster time-to-first-audio vs 3.8 Live, 2,000+ voices, thinkingLevel dial, tool use; plus Gemini 4 Live Translate)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "source": "futuretools.io news (Dec 2) + Hacker News (128 points, 23 comments, https://news.ycombinator.com/item?id=50732125); docs https://aistudio.google.com/docs/models/gemini-4-live",
+      "date": "2026-12-03",
+      "slug": "gemini-live-voltline-voice-desk"
     }
   ],
   "built": [
