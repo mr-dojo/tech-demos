@@ -172,6 +172,14 @@
       "source": "futuretools.io news (Dec 2) + Hacker News (128 points, 23 comments, https://news.ycombinator.com/item?id=50732125); docs https://aistudio.google.com/docs/models/gemini-4-live",
       "date": "2026-12-03",
       "slug": "gemini-live-voltline-voice-desk"
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "title": "Qwen4-35B-A3B (Qwen open-weight multimodal MoE, 35B total / 3B active, Apache 2.0, native 1M context, hybrid linear+sparse attention; runs locally via Ollama, llama.cpp, MLX, vLLM)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hacker News front page (816 points, 194 comments, https://news.ycombinator.com/item?id=50755448); 3,263 Hugging Face likes on day one",
+      "date": "2026-12-04",
+      "slug": "qwen4-voltline-local-agent"
     }
   ],
   "built": [
