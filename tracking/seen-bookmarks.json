@@ -180,6 +180,14 @@
       "source": "Hacker News front page (816 points, 194 comments, https://news.ycombinator.com/item?id=50755448); 3,263 Hugging Face likes on day one",
       "date": "2026-12-04",
       "slug": "qwen4-voltline-local-agent"
+    },
+    {
+      "id": "strata-inference-engine",
+      "title": "Strata (Niko1221/Strata: MIT local inference engine + desktop/terminal app that runs big open models like Qwen4-35B-A3B on consumer NVIDIA/AMD/Intel/Apple hardware via VRAM-sized 'packs'; OpenAI- and Anthropic-compatible APIs)",
+      "url": "https://github.com/Niko1221/Strata",
+      "source": "GitHub trending daily (2,847 stars today, ~55.6k total, #2 on the page); same-day trending neighbors magnitudedev/magnitude (1,026 today) and unsloth show the local-inference wave",
+      "date": "2026-12-07",
+      "slug": "strata-voltline-rig-check"
     }
   ],
   "built": [
