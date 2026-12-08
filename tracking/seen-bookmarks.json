@@ -188,6 +188,14 @@
       "source": "GitHub trending daily (2,847 stars today, ~55.6k total, #2 on the page); same-day trending neighbors magnitudedev/magnitude (1,026 today) and unsloth show the local-inference wave",
       "date": "2026-12-07",
       "slug": "strata-voltline-rig-check"
+    },
+    {
+      "id": "cohere-transcribe-2",
+      "title": "Cohere Transcribe 2 + Transcribe 2 Nano (Apache 2.0 open-weight ASR: 2B / 450M, word timestamps, language detection, verbatim/clean modes; #1 open model on HF Open ASR Leaderboard)",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News front page (390 points, 115 comments; released 2026-12-07)",
+      "date": "2026-12-08",
+      "slug": "transcribe2-voltline-voice-notes"
     }
   ],
   "built": [
