@@ -196,6 +196,14 @@
       "source": "Hacker News front page (390 points, 115 comments; released 2026-12-07)",
       "date": "2026-12-08",
       "slug": "transcribe2-voltline-voice-notes"
+    },
+    {
+      "id": "hindsight-agent-memory",
+      "title": "Hindsight (MIT agent memory that learns: retain/recall/reflect, mental models, MCP; local LLMs via Ollama/LM Studio; Docker server + TS/Python clients)",
+      "url": "https://github.com/hindsightai/hindsight",
+      "source": "GitHub trending daily (1,563 stars today, ~67k total)",
+      "date": "2026-12-09",
+      "slug": "hindsight-voltline-memory-desk"
     }
   ],
   "built": [
