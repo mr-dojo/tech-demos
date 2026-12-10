@@ -204,6 +204,13 @@
       "source": "GitHub trending daily (1,563 stars today, ~67k total)",
       "date": "2026-12-09",
       "slug": "hindsight-voltline-memory-desk"
+    },
+    {
+      "id": "context-mode",
+      "title": "Context Mode (mksglu/context-mode: free local plugin for 11 coding agents that keeps tool output out of the context window via sandboxed execution + SQLite FTS5 search; ctx_execute/ctx_index/ctx_search MCP tools; zero telemetry; ELv2)",
+      "url": "https://github.com/mksglu/context-mode",
+      "source": "github-trending",
+      "date": "2026-12-10"
     }
   ],
   "built": [
