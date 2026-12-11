@@ -211,6 +211,14 @@
       "url": "https://github.com/mksglu/context-mode",
       "source": "github-trending",
       "date": "2026-12-10"
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "title": "Gemini Transcribe 1 + Gemini Transcribe Live 1 (Google speech-to-text API: batch audio up to 8 hours with word-level timestamps and up to 8 speakers under 15 minutes; live streaming across 88 languages including 8kHz telephony; up to 1,000 custom terms; Gemini API and AI Studio)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Hacker News front page (547 points, 285 comments, https://news.ycombinator.com/item?id=50841026) + futuretools.io news (Dec 10, 2026)",
+      "date": "2026-12-11",
+      "slug": "gemini-transcribe-voltline-counter-calls"
     }
   ],
   "built": [
