@@ -219,6 +219,13 @@
       "source": "Hacker News front page (547 points, 285 comments, https://news.ycombinator.com/item?id=50841026) + futuretools.io news (Dec 10, 2026)",
       "date": "2026-12-11",
       "slug": "gemini-transcribe-voltline-counter-calls"
+    },
+    {
+      "id": "heygen-hyperframes",
+      "title": "HyperFrames by HeyGen (open-source HTML-to-MP4 AI video editor, Apache 2.0, npm hyperframes; 2,731 GitHub stars today, ~103K total)",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "github-trending",
+      "date": "2026-12-14"
     }
   ],
   "built": [
