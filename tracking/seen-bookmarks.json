@@ -226,6 +226,14 @@
       "url": "https://github.com/heygen-com/hyperframes",
       "source": "github-trending",
       "date": "2026-12-14"
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "title": "DeepSeek-V4.1-Flash-1214 (parallel tool calls + computer use)",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "source": "Hacker News (2257 pts/952 comments) + futuretools.io",
+      "date": "2026-12-15",
+      "slug": "deepseek-flash-voltline-parallel-agent"
     }
   ],
   "built": [
