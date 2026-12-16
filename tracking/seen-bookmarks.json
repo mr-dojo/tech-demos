@@ -234,6 +234,13 @@
       "source": "Hacker News (2257 pts/952 comments) + futuretools.io",
       "date": "2026-12-15",
       "slug": "deepseek-flash-voltline-parallel-agent"
+    },
+    {
+      "id": "gradiated-grad",
+      "title": "Grad by Gradiated (MIT open-source post-training stack: turn production traces into small task-specific models 100M-27B; CLI, recipes, grad local, TS/Python/Go/Rust SDKs, self-host on Postgres+S3; beta)",
+      "url": "https://github.com/gradiated/grad",
+      "source": "Hacker News Show HN (225 points / 28 comments)",
+      "date": "2026-12-16"
     }
   ],
   "built": [
