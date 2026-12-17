@@ -241,6 +241,14 @@
       "url": "https://github.com/gradiated/grad",
       "source": "Hacker News Show HN (225 points / 28 comments)",
       "date": "2026-12-16"
+    },
+    {
+      "id": "saadkamal-opensky",
+      "title": "Opensky \u2013 open-source desktop AI agent (alternative to OpenAI Skydive)",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "hackernews (562 pts / 138 comments, front page)",
+      "date": "2026-12-17",
+      "slug": "opensky-voltline-pointer"
     }
   ],
   "built": [
