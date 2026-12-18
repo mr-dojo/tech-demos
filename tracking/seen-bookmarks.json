@@ -244,11 +244,19 @@
     },
     {
       "id": "saadkamal-opensky",
-      "title": "Opensky \u2013 open-source desktop AI agent (alternative to OpenAI Skydive)",
+      "title": "Opensky – open-source desktop AI agent (alternative to OpenAI Skydive)",
       "url": "https://github.com/saadkamal/opensky",
       "source": "hackernews (562 pts / 138 comments, front page)",
       "date": "2026-12-17",
       "slug": "opensky-voltline-pointer"
+    },
+    {
+      "id": "mistral-5-nano-flash",
+      "title": "Mistral 5 Nano & Flash (NemoChonks — open-weight MoE models: 95B/7B active Nano & 422B/24B active Flash, strong at agentic cyber defense, coding & frontend)",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News front page (1505 pts / 363 comments, https://news.ycombinator.com/item?id=50940325)",
+      "date": "2026-12-18",
+      "slug": "mistral5-voltline-patch-bench"
     }
   ],
   "built": [
