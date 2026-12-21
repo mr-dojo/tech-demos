@@ -257,6 +257,14 @@
       "source": "Hacker News front page (1505 pts / 363 comments, https://news.ycombinator.com/item?id=50940325)",
       "date": "2026-12-18",
       "slug": "mistral5-voltline-patch-bench"
+    },
+    {
+      "id": "gemini-helium",
+      "title": "Gemini Helium (Google fast, low-cost model for high-volume agentic workloads: 40%+ fewer output tokens than Gemini Hydrogen, 1M context, parallel tool calls; $1.50/$7.50 per 1M tokens; Gemini API and AI Studio)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News (827 points / 672 comments, https://news.ycombinator.com/item?id=50953587) + futuretools.io news (Dec 18, 2026)",
+      "date": "2026-12-21",
+      "slug": "helium-voltline-batch-desk"
     }
   ],
   "built": [
