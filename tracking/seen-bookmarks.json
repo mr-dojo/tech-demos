@@ -273,6 +273,14 @@
       "source": "Hacker News front page (1232 points / 1319 comments, https://news.ycombinator.com/item?id=50995718) + futuretools.io Matt's Pick (Dec 21, 2026) + Simon Willison (HN 584/90)",
       "date": "2026-12-22",
       "slug": "claude56-voltline-3d-build"
+    },
+    {
+      "id": "earendil-works-pi",
+      "title": "Pi (earendil-works/pi: minimal, extensible TypeScript agent harness & @earendil-works/pi-coding-agent SDK for Bun/Node with branching SessionManager tree, live extensions, tools, RPC, and unified LLM API)",
+      "url": "https://github.com/earendil-works/pi",
+      "source": "GitHub trending daily (+534 stars today, 128.8k total) + Show HN ecosystem buzz (unrefuse plugin for Pi, 140 points / 25 comments, https://news.ycombinator.com/item?id=51001491)",
+      "date": "2026-12-23",
+      "slug": "pi-voltline-harness-lab"
     }
   ],
   "built": [
