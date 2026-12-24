@@ -281,6 +281,14 @@
       "source": "GitHub trending daily (+534 stars today, 128.8k total) + Show HN ecosystem buzz (unrefuse plugin for Pi, 140 points / 25 comments, https://news.ycombinator.com/item?id=51001491)",
       "date": "2026-12-23",
       "slug": "pi-voltline-harness-lab"
+    },
+    {
+      "id": "anthropics-sandbox-runtime",
+      "title": "Anthropic Sandbox Runtime (srt / @anthropic-ai/sandbox-runtime: lightweight OS-level sandboxing CLI + TypeScript library for AI agents and local MCP servers using bubblewrap/sandbox-exec, no containers)",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "source": "GitHub trending daily (+429 stars today, 8,174 total)",
+      "date": "2026-12-24",
+      "slug": "srt-voltline-sandbox-lab"
     }
   ],
   "built": [
