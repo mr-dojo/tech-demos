@@ -289,6 +289,14 @@
       "source": "GitHub trending daily (+429 stars today, 8,174 total)",
       "date": "2026-12-24",
       "slug": "srt-voltline-sandbox-lab"
+    },
+    {
+      "id": "reverse-api-engineer",
+      "title": "Reverse API Engineer (kalil0321/reverse-api-engineer: MIT CLI & agent tool that captures browser traffic to HAR and synthesizes typed API clients in TypeScript, Python, Go, and more)",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "source": "GitHub trending daily (+1,522 stars today, 10,923 total; trending 2 days straight, up from +851/day on Dec 24)",
+      "date": "2026-12-25",
+      "slug": "rae-voltline-har-studio"
     }
   ],
   "built": [
