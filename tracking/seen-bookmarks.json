@@ -297,6 +297,13 @@
       "source": "GitHub trending daily (+1,522 stars today, 10,923 total; trending 2 days straight, up from +851/day on Dec 24)",
       "date": "2026-12-25",
       "slug": "rae-voltline-har-studio"
+    },
+    {
+      "id": "0x0funky-agent-sprite-forge",
+      "title": "Agent Sprite Forge (0x0funky/agent-sprite-forge: agent skills that turn a request into 2D game art: characters, move sprite sheets, maps and playable browser games; for Claude Code, Codex, Grok, Antigravity)",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "source": "github-trending",
+      "date": "2026-12-28"
     }
   ],
   "built": [
