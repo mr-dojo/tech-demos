@@ -304,6 +304,13 @@
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "source": "github-trending",
       "date": "2026-12-28"
+    },
+    {
+      "id": "facebookresearch-stem-fission",
+      "title": "Stem Fission (Meta FAIR: MIT open-weight music source separation model splitting songs into vocals/drums/bass/other; v1-Large 1B and v1-Small 444M for on-device, plus dereverb; uv CLI + Python API, HF weights)",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Hacker News Show HN (135 points / 36 comments)",
+      "date": "2026-12-29"
     }
   ],
   "built": [
