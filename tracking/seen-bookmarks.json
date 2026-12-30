@@ -311,6 +311,13 @@
       "url": "https://github.com/facebookresearch/stem-fission",
       "source": "Hacker News Show HN (135 points / 36 comments)",
       "date": "2026-12-29"
+    },
+    {
+      "id": "kantiai-kanti-tts",
+      "title": "Kanti TTS (Apache-2.0 open-source neural English TTS; Kanti Tiny 254 KB engine+weights runs CPU-only even on an ESP32, Kanti Small 5.4 MB; C engine plus npm/pip kanti-tts packages, HF weights kantiml/kanti-tiny)",
+      "url": "https://github.com/kantiai/kanti-tts",
+      "source": "Hacker News Show HN (238 points / 81 comments), kantiai.com",
+      "date": "2026-12-30"
     }
   ],
   "built": [
