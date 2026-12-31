@@ -318,6 +318,14 @@
       "url": "https://github.com/kantiai/kanti-tts",
       "source": "Hacker News Show HN (238 points / 81 comments), kantiai.com",
       "date": "2026-12-30"
+    },
+    {
+      "id": "sunmodza-picgrep",
+      "title": "Picgrep (MIT Rust 'ripgrep for local images': object counts, spatial layout, OCR, CLIP search, duplicates; 100% local ONNX, CLI + MCP server)",
+      "url": "https://github.com/sunmodza/picgrep",
+      "source": "Hacker News front page + Show HN (105 points / 22 comments), news.ycombinator.com/item?id=51129845",
+      "date": "2026-12-31",
+      "slug": "picgrep-voltline-photo-finder"
     }
   ],
   "built": [
