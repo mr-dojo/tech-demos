@@ -326,6 +326,14 @@
       "source": "Hacker News front page + Show HN (105 points / 22 comments), news.ycombinator.com/item?id=51129845",
       "date": "2026-12-31",
       "slug": "picgrep-voltline-photo-finder"
+    },
+    {
+      "id": "colombo-77-trapman",
+      "title": "Trapman (endless honeypot/tarpit maze for AI attack agents; deterministic fake freight-company network, zero deps, Node 20+)",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "Show HN (202 points / 61 comments), news.ycombinator.com/item?id=51102137; context: futuretools.io AI-assisted cyberattack news",
+      "date": "2027-01-01",
+      "slug": "trapman-voltline-tarpit-watch"
     }
   ],
   "built": [
